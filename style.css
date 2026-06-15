@@ -1,0 +1,54 @@
+
+:root { --brand-color: #009688; --hero-bg: #1a3a6e; }
+
+body { background-color: #f4f7f9; margin: 0; font-family: sans-serif; }
+
+
+nav { 
+    position: sticky; top: 0; z-index: 100;
+    background: var(--brand-color); padding: 15px 50px; 
+    display: flex; justify-content: space-between; color: white; 
+}
+nav .menu a { 
+    color: white !important; 
+    text-decoration: none !important; 
+    margin-left: 20px; 
+    font-weight: bold; 
+    border-bottom: none !important;
+}
+nav a.active {
+    border-bottom: 2px solid white !important;
+}
+
+.container { max-width: 800px; margin: 30px auto; padding: 0 15px; }
+
+
+.hero-card { background: var(--hero-bg); color: white; padding: 30px; border-radius: 10px; display: flex; align-items: center; gap: 25px; }
+.hero-card img { width: 100px; height: 100px; border-radius: 50%; object-fit: cover; border: 3px solid white; }
+.hero-text h1 { margin: 0; font-size: 24px; }
+.subtitle { opacity: 0.9; font-size: 0.9em; margin: 5px 0 10px 0; }
+
+
+.card { background: white; padding: 20px; margin-top: 20px; border-radius: 10px; box-shadow: 0 2px 5px rgba(0,0,0,0.05); }
+
+
+.skill-tag { background: #e0f2f1; color: var(--brand-color); padding: 5px 12px; border-radius: 15px; margin-right: 10px; font-size: 0.85em; font-weight: bold; }
+.harapan-list { list-style: none; padding: 0; }
+.harapan-list li { margin-bottom: 15px; padding-left: 20px; border-left: 4px solid var(--brand-color); line-height: 1.6; }
+
+
+.bobot-grid { display: flex; justify-content: space-around; background: #f9f9f9; padding: 10px; border-radius: 5px; margin-bottom: 20px; font-weight: bold; }
+.input-group { margin-bottom: 15px; }
+.input-group label { display: block; font-weight: bold; margin-bottom: 5px; color: #333; }
+.input-group input { width: 100%; padding: 12px; border: 1px solid #ddd; border-radius: 5px; box-sizing: border-box; }
+button { width: 100%; padding: 12px; background-color: var(--brand-color); color: white; border: none; border-radius: 5px; cursor: pointer; font-weight: bold; margin-top: 10px; }
+
+
+.result-box { 
+    margin-top: 20px; padding: 20px; border-radius: 5px; text-align: center; font-size: 1.2em; display: none; 
+}
+.grade-A { background-color: #c8e6c9; }
+.grade-B { background-color: #fff9c4; }
+.grade-C { background-color: #ffe0b2; }
+.grade-D { background-color: #ffccbc; }
+.grade-E { background-color: #ef9a9a; }
